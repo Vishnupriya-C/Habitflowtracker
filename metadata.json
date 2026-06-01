@@ -1,0 +1,6 @@
+{
+  "name": "HabitFlow",
+  "description": "A beautiful Material 3 daily habit tracker with streak counters, weekly analytics reports powered by Gemini AI, and local/cloud synchronization features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
